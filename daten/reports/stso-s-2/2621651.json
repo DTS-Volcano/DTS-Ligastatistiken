@@ -1,0 +1,125 @@
+{
+ "date": "30.11.2026",
+ "home": "Die Humorlosen",
+ "guest": "Dart Ost",
+ "games": [
+  {
+   "round": 1,
+   "home": "Michael Loser",
+   "guest": "Phillipe Graf",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Valentin Matt",
+   "guest": "Joel Ghirlanda",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Martin Seidelmann",
+   "guest": "Daniel Forrer",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "David Laritz",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Martin Seidelmann",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Michael Loser",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Valentin Matt",
+   "guest": "Daniel Forrer",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "David Laritz",
+   "guest": "Phillipe Graf",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Michael Loser",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Martin Seidelmann",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Valentin Matt",
+   "guest": "Phillipe Graf",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "David Laritz",
+   "guest": "Daniel Forrer",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Michael Loser",
+   "guest": "Daniel Forrer",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Valentin Matt",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Martin Seidelmann",
+   "guest": "Phillipe Graf",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "David Laritz",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "16:2",
+  "32:8"
+ ],
+ "extras": []
+}
