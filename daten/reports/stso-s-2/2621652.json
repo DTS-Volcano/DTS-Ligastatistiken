@@ -1,0 +1,125 @@
+{
+ "date": "30.11.2026",
+ "home": "Dynamo Tresen",
+ "guest": "2010er Steel",
+ "games": [
+  {
+   "round": 1,
+   "home": "Fabian Ziegler",
+   "guest": "Serge Schiess",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Jonas Herbinger",
+   "guest": "Lucky Aebischer",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Oliver Hutter",
+   "guest": "Marc Brassel",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Angelo Michielin",
+   "guest": "Marcel Staubli",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Oliver Hutter",
+   "guest": "Lucky Aebischer",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Fabian Ziegler",
+   "guest": "Marcel Staubli",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Jonas Herbinger",
+   "guest": "Marc Brassel",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Angelo Michielin",
+   "guest": "Serge Schiess",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Fabian Ziegler",
+   "guest": "Lucky Aebischer",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Oliver Hutter",
+   "guest": "Marcel Staubli",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Jonas Herbinger",
+   "guest": "Serge Schiess",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Angelo Michielin",
+   "guest": "Marc Brassel",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Fabian Ziegler",
+   "guest": "Marc Brassel",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Jonas Herbinger",
+   "guest": "Luis Munoz",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Oliver Hutter",
+   "guest": "Serge Schiess",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Angelo Michielin",
+   "guest": "Lucky Aebischer",
+   "sets": "0:2",
+   "home_win": false
+  }
+ ],
+ "summary": [
+  "0:3",
+  "7:11",
+  "20:26"
+ ],
+ "extras": []
+}
