@@ -1,0 +1,125 @@
+{
+ "date": "02.12.2026",
+ "home": "Irish Skulls ;) Steel",
+ "guest": "DARTFABRIK STEEL",
+ "games": [
+  {
+   "round": 1,
+   "home": "Matthias Sutter",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Chris Malang",
+   "guest": "Adam Montgomery",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Marco Müller",
+   "guest": "Markus Müller",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Martin Gerber",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Marco Müller",
+   "guest": "Adam Montgomery",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Matthias Sutter",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Chris Malang",
+   "guest": "Markus Müller",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Martin Gerber",
+   "guest": "Alex Grohmann",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Matthias Sutter",
+   "guest": "Adam Montgomery",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Marco Müller",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Chris Malang",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Martin Gerber",
+   "guest": "Markus Müller",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Matthias Sutter",
+   "guest": "Markus Müller",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Chris Malang",
+   "guest": "Lukas Hollenstein",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Marco Müller",
+   "guest": "Alex Grohmann",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Martin Gerber",
+   "guest": "Adam Montgomery",
+   "sets": "2:1",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "10:8",
+  "21:21"
+ ],
+ "extras": []
+}

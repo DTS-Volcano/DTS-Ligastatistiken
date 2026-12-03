@@ -1520,27 +1520,144 @@
     ]
    },
    "extras": []
+  },
+  {
+   "date": "02.12.2026",
+   "opp": "Braschtli's Darter 2",
+   "home": true,
+   "points": "3:0",
+   "games": "12:6",
+   "sets": "26:19",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621654&gruppe=STSO S 2",
+   "nr": "2621654",
+   "rounds": {
+    "1": [
+     {
+      "mine": "Christoph Wildermuth",
+      "opp": "Christian Hutter",
+      "sets": "1:2",
+      "won": false
+     },
+     {
+      "mine": "Juliano Goncalves da Costa",
+      "opp": "Richard Sieber",
+      "sets": "1:2",
+      "won": false
+     },
+     {
+      "mine": "Kevin Notter",
+      "opp": "Heiri Kuratli",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Daniel Laszlo Sandor",
+      "opp": "Andreas Hutter",
+      "sets": "2:0",
+      "won": true
+     }
+    ],
+    "3": [
+     {
+      "mine": "Kevin Notter",
+      "opp": "Richard Sieber",
+      "sets": "0:2",
+      "won": false
+     },
+     {
+      "mine": "Christoph Wildermuth",
+      "opp": "Andreas Hutter",
+      "sets": "2:0",
+      "won": true
+     },
+     {
+      "mine": "Juliano Goncalves da Costa",
+      "opp": "Heiri Kuratli",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Daniel Laszlo Sandor",
+      "opp": "Christian Hutter",
+      "sets": "0:2",
+      "won": false
+     }
+    ],
+    "2": [
+     {
+      "mine": "Christoph Wildermuth",
+      "opp": "Richard Sieber",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Kevin Notter",
+      "opp": "Andreas Hutter",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Juliano Goncalves da Costa",
+      "opp": "Christian Hutter",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Daniel Laszlo Sandor",
+      "opp": "Heiri Kuratli",
+      "sets": "0:2",
+      "won": false
+     }
+    ],
+    "4": [
+     {
+      "mine": "Christoph Wildermuth",
+      "opp": "Heiri Kuratli",
+      "sets": "2:1",
+      "won": true
+     },
+     {
+      "mine": "Juliano Goncalves da Costa",
+      "opp": "Andreas Hutter",
+      "sets": "2:0",
+      "won": true
+     },
+     {
+      "mine": "Kevin Notter",
+      "opp": "Christian Hutter",
+      "sets": "0:2",
+      "won": false
+     },
+     {
+      "mine": "Daniel Laszlo Sandor",
+      "opp": "Richard Sieber",
+      "sets": "2:1",
+      "won": true
+     }
+    ]
+   },
+   "extras": []
   }
  ],
  "players": [
   {
    "name": "Christoph Wildermuth",
    "rank": 7,
-   "n": 36,
-   "w": 28,
-   "l": 8,
-   "avg_opp": 27.805555555555557,
+   "n": 40,
+   "w": 31,
+   "l": 9,
+   "avg_opp": 28.375,
    "brackets": {
     "top": [
-     7,
-     2
+     8,
+     4
     ],
     "mid": [
-     4,
-     6
+     3,
+     5
     ],
     "low": [
-     17,
+     20,
      0
     ]
    },
@@ -1563,7 +1680,7 @@
      "date": "24.08.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Marc Brassel",
@@ -1573,7 +1690,7 @@
      "date": "24.08.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 18
+     "opp_rank": 20
     },
     {
      "opp": "Luis Munoz",
@@ -1613,7 +1730,7 @@
      "date": "07.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 31
+     "opp_rank": 32
     },
     {
      "opp": "Jonas Herbinger",
@@ -1643,7 +1760,7 @@
      "date": "14.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Mic Andres",
@@ -1653,7 +1770,7 @@
      "date": "14.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 35
     },
     {
      "opp": "Martin Vomend",
@@ -1673,7 +1790,7 @@
      "date": "23.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 29
+     "opp_rank": 30
     },
     {
      "opp": "Joel Ghirlanda",
@@ -1683,7 +1800,7 @@
      "date": "23.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 30
+     "opp_rank": 31
     },
     {
      "opp": "Phillipe Graf",
@@ -1693,7 +1810,7 @@
      "date": "23.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 12
     },
     {
      "opp": "Silvan Bücheli",
@@ -1713,7 +1830,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 12
+     "opp_rank": 10
     },
     {
      "opp": "Christian Hutter",
@@ -1723,7 +1840,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 8
     },
     {
      "opp": "Andreas Hutter",
@@ -1753,7 +1870,7 @@
      "date": "21.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 34
     },
     {
      "opp": "Michael Loser",
@@ -1833,7 +1950,7 @@
      "date": "04.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Matthias Sutter",
@@ -1843,7 +1960,7 @@
      "date": "04.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 24
+     "opp_rank": 21
     },
     {
      "opp": "Angelo Michielin",
@@ -1873,7 +1990,7 @@
      "date": "18.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 21
+     "opp_rank": 22
     },
     {
      "opp": "Martin Vomend",
@@ -1893,7 +2010,7 @@
      "date": "18.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Felix Schwager",
@@ -1904,24 +2021,419 @@
      "round": 4,
      "home": true,
      "opp_rank": 4
+    },
+    {
+     "opp": "Christian Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "1:2",
+     "date": "02.12.2026",
+     "round": 1,
+     "home": true,
+     "opp_rank": 8
+    },
+    {
+     "opp": "Richard Sieber",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 2,
+     "home": true,
+     "opp_rank": 10
+    },
+    {
+     "opp": "Andreas Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:0",
+     "date": "02.12.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 63
+    },
+    {
+     "opp": "Heiri Kuratli",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 43
+    }
+   ],
+   "team": "Double Trouble Steeldarters"
+  },
+  {
+   "name": "Juliano Goncalves da Costa",
+   "rank": 16,
+   "n": 33,
+   "w": 21,
+   "l": 12,
+   "avg_opp": 28.09090909090909,
+   "brackets": {
+    "top": [
+     3,
+     4
+    ],
+    "mid": [
+     4,
+     6
+    ],
+    "low": [
+     14,
+     2
+    ]
+   },
+   "rows": [
+    {
+     "opp": "Luis Munoz",
+     "opp_team": "2010er Steel",
+     "won": true,
+     "sets": "2:0",
+     "date": "24.08.2026",
+     "round": 1,
+     "home": false,
+     "opp_rank": 40
+    },
+    {
+     "opp": "Marc Brassel",
+     "opp_team": "2010er Steel",
+     "won": true,
+     "sets": "2:1",
+     "date": "24.08.2026",
+     "round": 2,
+     "home": false,
+     "opp_rank": 20
+    },
+    {
+     "opp": "Marcel Staubli",
+     "opp_team": "2010er Steel",
+     "won": true,
+     "sets": "2:1",
+     "date": "24.08.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 50
+    },
+    {
+     "opp": "Lucky Aebischer",
+     "opp_team": "2010er Steel",
+     "won": true,
+     "sets": "2:0",
+     "date": "24.08.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 39
+    },
+    {
+     "opp": "Martin Gerber",
+     "opp_team": "Irish Skulls ;) Steel",
+     "won": true,
+     "sets": "2:0",
+     "date": "02.09.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 6
+    },
+    {
+     "opp": "Oliver Hutter",
+     "opp_team": "Dynamo Tresen",
+     "won": true,
+     "sets": "2:0",
+     "date": "07.09.2026",
+     "round": 1,
+     "home": false,
+     "opp_rank": 32
+    },
+    {
+     "opp": "Jonas Herbinger",
+     "opp_team": "Dynamo Tresen",
+     "won": true,
+     "sets": "2:1",
+     "date": "07.09.2026",
+     "round": 2,
+     "home": false,
+     "opp_rank": 37
+    },
+    {
+     "opp": "Cedric Hutter",
+     "opp_team": "Dynamo Tresen",
+     "won": true,
+     "sets": "2:0",
+     "date": "07.09.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 55
+    },
+    {
+     "opp": "Patric Fricker",
+     "opp_team": "Dynamo Tresen",
+     "won": false,
+     "sets": "0:2",
+     "date": "07.09.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 47
+    },
+    {
+     "opp": "Mic Andres",
+     "opp_team": "Irish Skulls Steel",
+     "won": true,
+     "sets": "2:1",
+     "date": "14.09.2026",
+     "round": 1,
+     "home": false,
+     "opp_rank": 35
+    },
+    {
+     "opp": "Martin Vomend",
+     "opp_team": "Irish Skulls Steel",
+     "won": true,
+     "sets": "2:1",
+     "date": "14.09.2026",
+     "round": 2,
+     "home": false,
+     "opp_rank": 44
+    },
+    {
+     "opp": "Felix Schwager",
+     "opp_team": "Irish Skulls Steel",
+     "won": false,
+     "sets": "1:2",
+     "date": "14.09.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 4
+    },
+    {
+     "opp": "Elia Meyer",
+     "opp_team": "Irish Skulls Steel",
+     "won": false,
+     "sets": "0:2",
+     "date": "14.09.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 19
+    },
+    {
+     "opp": "Joel Ghirlanda",
+     "opp_team": "Dart Ost",
+     "won": true,
+     "sets": "2:0",
+     "date": "23.09.2026",
+     "round": 1,
+     "home": true,
+     "opp_rank": 31
+    },
+    {
+     "opp": "Alessio Demarchi",
+     "opp_team": "Dart Ost",
+     "won": true,
+     "sets": "2:0",
+     "date": "23.09.2026",
+     "round": 2,
+     "home": true,
+     "opp_rank": 30
+    },
+    {
+     "opp": "Silvan Bücheli",
+     "opp_team": "Dart Ost",
+     "won": true,
+     "sets": "2:1",
+     "date": "23.09.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 5
+    },
+    {
+     "opp": "Phillipe Graf",
+     "opp_team": "Dart Ost",
+     "won": true,
+     "sets": "2:1",
+     "date": "23.09.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 12
+    },
+    {
+     "opp": "Adam Montgomery",
+     "opp_team": "DARTFABRIK STEEL",
+     "won": false,
+     "sets": "0:2",
+     "date": "05.10.2026",
+     "round": 1,
+     "home": false,
+     "opp_rank": 24
+    },
+    {
+     "opp": "Alex Grohmann",
+     "opp_team": "DARTFABRIK STEEL",
+     "won": true,
+     "sets": "2:0",
+     "date": "05.10.2026",
+     "round": 2,
+     "home": false,
+     "opp_rank": 23
+    },
+    {
+     "opp": "Markus Müller",
+     "opp_team": "DARTFABRIK STEEL",
+     "won": false,
+     "sets": "0:2",
+     "date": "05.10.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 14
+    },
+    {
+     "opp": "Daniel Strasser",
+     "opp_team": "DARTFABRIK STEEL",
+     "won": false,
+     "sets": "1:2",
+     "date": "05.10.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 17
+    },
+    {
+     "opp": "Matthias Sutter",
+     "opp_team": "Irish Skulls ;) Steel",
+     "won": false,
+     "sets": "0:2",
+     "date": "04.11.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 21
+    },
+    {
+     "opp": "Marco Müller",
+     "opp_team": "Irish Skulls ;) Steel",
+     "won": false,
+     "sets": "0:2",
+     "date": "04.11.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 9
+    },
+    {
+     "opp": "Patric Fricker",
+     "opp_team": "Dynamo Tresen",
+     "won": true,
+     "sets": "2:0",
+     "date": "11.11.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 47
+    },
+    {
+     "opp": "Angelo Michielin",
+     "opp_team": "Dynamo Tresen",
+     "won": true,
+     "sets": "2:0",
+     "date": "11.11.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 58
+    },
+    {
+     "opp": "Joel Ghirlanda",
+     "opp_team": "Dart Ost",
+     "won": true,
+     "sets": "2:0",
+     "date": "25.11.2026",
+     "round": 1,
+     "home": false,
+     "opp_rank": 31
+    },
+    {
+     "opp": "Phillipe Graf",
+     "opp_team": "Dart Ost",
+     "won": false,
+     "sets": "1:2",
+     "date": "25.11.2026",
+     "round": 2,
+     "home": false,
+     "opp_rank": 12
+    },
+    {
+     "opp": "Jan Müller",
+     "opp_team": "Dart Ost",
+     "won": false,
+     "sets": "1:2",
+     "date": "25.11.2026",
+     "round": 3,
+     "home": false,
+     "opp_rank": 36
+    },
+    {
+     "opp": "Silvan Bücheli",
+     "opp_team": "Dart Ost",
+     "won": false,
+     "sets": "1:2",
+     "date": "25.11.2026",
+     "round": 4,
+     "home": false,
+     "opp_rank": 5
+    },
+    {
+     "opp": "Richard Sieber",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "1:2",
+     "date": "02.12.2026",
+     "round": 1,
+     "home": true,
+     "opp_rank": 10
+    },
+    {
+     "opp": "Christian Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 2,
+     "home": true,
+     "opp_rank": 8
+    },
+    {
+     "opp": "Heiri Kuratli",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 43
+    },
+    {
+     "opp": "Andreas Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:0",
+     "date": "02.12.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 63
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Nevio Bachmann",
-   "rank": 14,
+   "rank": 15,
    "n": 33,
    "w": 21,
    "l": 12,
-   "avg_opp": 31.0,
+   "avg_opp": 30.939393939393938,
    "brackets": {
     "top": [
-     1,
+     2,
      7
     ],
     "mid": [
-     4,
+     3,
      3
     ],
     "low": [
@@ -2008,7 +2520,7 @@
      "date": "07.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 31
+     "opp_rank": 32
     },
     {
      "opp": "Felix Schwager",
@@ -2028,7 +2540,7 @@
      "date": "23.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 29
+     "opp_rank": 30
     },
     {
      "opp": "Daniel Forrer",
@@ -2068,7 +2580,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 12
+     "opp_rank": 10
     },
     {
      "opp": "Christian Hutter",
@@ -2078,7 +2590,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 8
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -2098,7 +2610,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 14
     },
     {
      "opp": "Alex Grohmann",
@@ -2108,7 +2620,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Lars Gamper",
@@ -2148,7 +2660,7 @@
      "date": "21.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 34
     },
     {
      "opp": "Michael Loser",
@@ -2178,7 +2690,7 @@
      "date": "27.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Marco Müller",
@@ -2188,7 +2700,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Matthias Sutter",
@@ -2198,7 +2710,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 24
+     "opp_rank": 21
     },
     {
      "opp": "Martin Gerber",
@@ -2258,345 +2770,30 @@
      "date": "11.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 9
-    }
-   ],
-   "team": "Double Trouble Steeldarters"
-  },
-  {
-   "name": "Juliano Goncalves da Costa",
-   "rank": 22,
-   "n": 29,
-   "w": 18,
-   "l": 11,
-   "avg_opp": 27.24137931034483,
-   "brackets": {
-    "top": [
-     3,
-     4
-    ],
-    "mid": [
-     5,
-     5
-    ],
-    "low": [
-     10,
-     2
-    ]
-   },
-   "rows": [
-    {
-     "opp": "Luis Munoz",
-     "opp_team": "2010er Steel",
-     "won": true,
-     "sets": "2:0",
-     "date": "24.08.2026",
-     "round": 1,
-     "home": false,
-     "opp_rank": 40
-    },
-    {
-     "opp": "Marc Brassel",
-     "opp_team": "2010er Steel",
-     "won": true,
-     "sets": "2:1",
-     "date": "24.08.2026",
-     "round": 2,
-     "home": false,
-     "opp_rank": 18
-    },
-    {
-     "opp": "Marcel Staubli",
-     "opp_team": "2010er Steel",
-     "won": true,
-     "sets": "2:1",
-     "date": "24.08.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 50
-    },
-    {
-     "opp": "Lucky Aebischer",
-     "opp_team": "2010er Steel",
-     "won": true,
-     "sets": "2:0",
-     "date": "24.08.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 39
-    },
-    {
-     "opp": "Martin Gerber",
-     "opp_team": "Irish Skulls ;) Steel",
-     "won": true,
-     "sets": "2:0",
-     "date": "02.09.2026",
-     "round": 4,
-     "home": true,
-     "opp_rank": 6
-    },
-    {
-     "opp": "Oliver Hutter",
-     "opp_team": "Dynamo Tresen",
-     "won": true,
-     "sets": "2:0",
-     "date": "07.09.2026",
-     "round": 1,
-     "home": false,
-     "opp_rank": 31
-    },
-    {
-     "opp": "Jonas Herbinger",
-     "opp_team": "Dynamo Tresen",
-     "won": true,
-     "sets": "2:1",
-     "date": "07.09.2026",
-     "round": 2,
-     "home": false,
-     "opp_rank": 37
-    },
-    {
-     "opp": "Cedric Hutter",
-     "opp_team": "Dynamo Tresen",
-     "won": true,
-     "sets": "2:0",
-     "date": "07.09.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 55
-    },
-    {
-     "opp": "Patric Fricker",
-     "opp_team": "Dynamo Tresen",
-     "won": false,
-     "sets": "0:2",
-     "date": "07.09.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 47
-    },
-    {
-     "opp": "Mic Andres",
-     "opp_team": "Irish Skulls Steel",
-     "won": true,
-     "sets": "2:1",
-     "date": "14.09.2026",
-     "round": 1,
-     "home": false,
-     "opp_rank": 33
-    },
-    {
-     "opp": "Martin Vomend",
-     "opp_team": "Irish Skulls Steel",
-     "won": true,
-     "sets": "2:1",
-     "date": "14.09.2026",
-     "round": 2,
-     "home": false,
-     "opp_rank": 44
-    },
-    {
-     "opp": "Felix Schwager",
-     "opp_team": "Irish Skulls Steel",
-     "won": false,
-     "sets": "1:2",
-     "date": "14.09.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 4
-    },
-    {
-     "opp": "Elia Meyer",
-     "opp_team": "Irish Skulls Steel",
-     "won": false,
-     "sets": "0:2",
-     "date": "14.09.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 17
-    },
-    {
-     "opp": "Joel Ghirlanda",
-     "opp_team": "Dart Ost",
-     "won": true,
-     "sets": "2:0",
-     "date": "23.09.2026",
-     "round": 1,
-     "home": true,
-     "opp_rank": 30
-    },
-    {
-     "opp": "Alessio Demarchi",
-     "opp_team": "Dart Ost",
-     "won": true,
-     "sets": "2:0",
-     "date": "23.09.2026",
-     "round": 2,
-     "home": true,
-     "opp_rank": 29
-    },
-    {
-     "opp": "Silvan Bücheli",
-     "opp_team": "Dart Ost",
-     "won": true,
-     "sets": "2:1",
-     "date": "23.09.2026",
-     "round": 3,
-     "home": true,
-     "opp_rank": 5
-    },
-    {
-     "opp": "Phillipe Graf",
-     "opp_team": "Dart Ost",
-     "won": true,
-     "sets": "2:1",
-     "date": "23.09.2026",
-     "round": 4,
-     "home": true,
-     "opp_rank": 10
-    },
-    {
-     "opp": "Adam Montgomery",
-     "opp_team": "DARTFABRIK STEEL",
-     "won": false,
-     "sets": "0:2",
-     "date": "05.10.2026",
-     "round": 1,
-     "home": false,
-     "opp_rank": 23
-    },
-    {
-     "opp": "Alex Grohmann",
-     "opp_team": "DARTFABRIK STEEL",
-     "won": true,
-     "sets": "2:0",
-     "date": "05.10.2026",
-     "round": 2,
-     "home": false,
-     "opp_rank": 20
-    },
-    {
-     "opp": "Markus Müller",
-     "opp_team": "DARTFABRIK STEEL",
-     "won": false,
-     "sets": "0:2",
-     "date": "05.10.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 19
-    },
-    {
-     "opp": "Daniel Strasser",
-     "opp_team": "DARTFABRIK STEEL",
-     "won": false,
-     "sets": "1:2",
-     "date": "05.10.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 15
-    },
-    {
-     "opp": "Matthias Sutter",
-     "opp_team": "Irish Skulls ;) Steel",
-     "won": false,
-     "sets": "0:2",
-     "date": "04.11.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 24
-    },
-    {
-     "opp": "Marco Müller",
-     "opp_team": "Irish Skulls ;) Steel",
-     "won": false,
-     "sets": "0:2",
-     "date": "04.11.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 8
-    },
-    {
-     "opp": "Patric Fricker",
-     "opp_team": "Dynamo Tresen",
-     "won": true,
-     "sets": "2:0",
-     "date": "11.11.2026",
-     "round": 3,
-     "home": true,
-     "opp_rank": 47
-    },
-    {
-     "opp": "Angelo Michielin",
-     "opp_team": "Dynamo Tresen",
-     "won": true,
-     "sets": "2:0",
-     "date": "11.11.2026",
-     "round": 4,
-     "home": true,
-     "opp_rank": 58
-    },
-    {
-     "opp": "Joel Ghirlanda",
-     "opp_team": "Dart Ost",
-     "won": true,
-     "sets": "2:0",
-     "date": "25.11.2026",
-     "round": 1,
-     "home": false,
-     "opp_rank": 30
-    },
-    {
-     "opp": "Phillipe Graf",
-     "opp_team": "Dart Ost",
-     "won": false,
-     "sets": "1:2",
-     "date": "25.11.2026",
-     "round": 2,
-     "home": false,
-     "opp_rank": 10
-    },
-    {
-     "opp": "Jan Müller",
-     "opp_team": "Dart Ost",
-     "won": false,
-     "sets": "1:2",
-     "date": "25.11.2026",
-     "round": 3,
-     "home": false,
-     "opp_rank": 36
-    },
-    {
-     "opp": "Silvan Bücheli",
-     "opp_team": "Dart Ost",
-     "won": false,
-     "sets": "1:2",
-     "date": "25.11.2026",
-     "round": 4,
-     "home": false,
-     "opp_rank": 5
+     "opp_rank": 11
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Daniel Laszlo Sandor",
-   "rank": 35,
-   "n": 22,
-   "w": 12,
-   "l": 10,
-   "avg_opp": 21.954545454545453,
+   "rank": 33,
+   "n": 26,
+   "w": 14,
+   "l": 12,
+   "avg_opp": 23.576923076923077,
    "brackets": {
     "top": [
      4,
-     5
+     7
     ],
     "mid": [
-     1,
-     4
+     2,
+     2
     ],
     "low": [
-     7,
-     1
+     8,
+     3
     ]
    },
    "rows": [
@@ -2628,7 +2825,7 @@
      "date": "02.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Naser Toja",
@@ -2648,7 +2845,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 8
     },
     {
      "opp": "Richard Sieber",
@@ -2658,7 +2855,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 12
+     "opp_rank": 10
     },
     {
      "opp": "Heiri Kuratli",
@@ -2718,7 +2915,7 @@
      "date": "21.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 34
     },
     {
      "opp": "Jonas Herbinger",
@@ -2738,7 +2935,7 @@
      "date": "11.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Felix Schwager",
@@ -2758,7 +2955,7 @@
      "date": "18.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Martin Vomend",
@@ -2778,7 +2975,7 @@
      "date": "18.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 21
+     "opp_rank": 22
     },
     {
      "opp": "Jan Müller",
@@ -2808,7 +3005,7 @@
      "date": "25.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 30
+     "opp_rank": 31
     },
     {
      "opp": "Phillipe Graf",
@@ -2818,6 +3015,46 @@
      "date": "25.11.2026",
      "round": 4,
      "home": false,
+     "opp_rank": 12
+    },
+    {
+     "opp": "Andreas Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:0",
+     "date": "02.12.2026",
+     "round": 1,
+     "home": true,
+     "opp_rank": 63
+    },
+    {
+     "opp": "Heiri Kuratli",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "0:2",
+     "date": "02.12.2026",
+     "round": 2,
+     "home": true,
+     "opp_rank": 43
+    },
+    {
+     "opp": "Christian Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "0:2",
+     "date": "02.12.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 8
+    },
+    {
+     "opp": "Richard Sieber",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 4,
+     "home": true,
      "opp_rank": 10
     }
    ],
@@ -2833,15 +3070,15 @@
    "brackets": {
     "top": [
      1,
-     4
+     5
     ],
     "mid": [
      3,
-     4
+     2
     ],
     "low": [
      4,
-     5
+     6
     ]
    },
    "rows": [
@@ -2853,7 +3090,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Matthias Sutter",
@@ -2863,7 +3100,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 21
     },
     {
      "opp": "Chris Malang",
@@ -2903,7 +3140,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 8
     },
     {
      "opp": "Richard Sieber",
@@ -2913,7 +3150,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 12
+     "opp_rank": 10
     },
     {
      "opp": "Lucky Aebischer",
@@ -2933,7 +3170,7 @@
      "date": "27.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Luis Munoz",
@@ -2983,7 +3220,7 @@
      "date": "18.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Felix Schwager",
@@ -3003,7 +3240,7 @@
      "date": "18.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 21
+     "opp_rank": 22
     },
     {
      "opp": "Martin Vomend",
@@ -3043,7 +3280,7 @@
      "date": "25.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 12
     },
     {
      "opp": "Joel Ghirlanda",
@@ -3053,7 +3290,7 @@
      "date": "25.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 30
+     "opp_rank": 31
     }
    ],
    "team": "Double Trouble Steeldarters"
@@ -3061,10 +3298,10 @@
   {
    "name": "Kevin Notter",
    "rank": 42,
-   "n": 34,
-   "w": 11,
-   "l": 23,
-   "avg_opp": 22.970588235294116,
+   "n": 38,
+   "w": 13,
+   "l": 25,
+   "avg_opp": 24.07894736842105,
    "brackets": {
     "top": [
      0,
@@ -3072,11 +3309,11 @@
     ],
     "mid": [
      4,
-     6
+     7
     ],
     "low": [
-     7,
-     5
+     9,
+     6
     ]
    },
    "rows": [
@@ -3088,7 +3325,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 21
     },
     {
      "opp": "Marco Müller",
@@ -3098,7 +3335,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Martin Gerber",
@@ -3128,7 +3365,7 @@
      "date": "14.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Felix Schwager",
@@ -3158,7 +3395,7 @@
      "date": "14.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 35
     },
     {
      "opp": "Markus Müller",
@@ -3168,7 +3405,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 14
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -3188,7 +3425,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 23
+     "opp_rank": 24
     },
     {
      "opp": "Alex Grohmann",
@@ -3198,7 +3435,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Michael Loser",
@@ -3218,7 +3455,7 @@
      "date": "21.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 34
     },
     {
      "opp": "Martin Seidelmann",
@@ -3248,7 +3485,7 @@
      "date": "27.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Lucky Aebischer",
@@ -3268,7 +3505,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 24
+     "opp_rank": 21
     },
     {
      "opp": "Marco Müller",
@@ -3278,7 +3515,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 8
+     "opp_rank": 9
     },
     {
      "opp": "Chris Malang",
@@ -3328,7 +3565,7 @@
      "date": "11.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Jonas Herbinger",
@@ -3358,7 +3595,7 @@
      "date": "18.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 21
+     "opp_rank": 22
     },
     {
      "opp": "Felix Schwager",
@@ -3378,7 +3615,7 @@
      "date": "18.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Phillipe Graf",
@@ -3388,7 +3625,7 @@
      "date": "25.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 12
     },
     {
      "opp": "Joel Ghirlanda",
@@ -3398,7 +3635,7 @@
      "date": "25.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 30
+     "opp_rank": 31
     },
     {
      "opp": "Silvan Bücheli",
@@ -3419,6 +3656,46 @@
      "round": 4,
      "home": false,
      "opp_rank": 36
+    },
+    {
+     "opp": "Heiri Kuratli",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 1,
+     "home": true,
+     "opp_rank": 43
+    },
+    {
+     "opp": "Andreas Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": true,
+     "sets": "2:1",
+     "date": "02.12.2026",
+     "round": 2,
+     "home": true,
+     "opp_rank": 63
+    },
+    {
+     "opp": "Richard Sieber",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "0:2",
+     "date": "02.12.2026",
+     "round": 3,
+     "home": true,
+     "opp_rank": 10
+    },
+    {
+     "opp": "Christian Hutter",
+     "opp_team": "Braschtli's Darter 2",
+     "won": false,
+     "sets": "0:2",
+     "date": "02.12.2026",
+     "round": 4,
+     "home": true,
+     "opp_rank": 8
     }
    ],
    "team": "Double Trouble Steeldarters"
@@ -3429,15 +3706,15 @@
    "n": 19,
    "w": 4,
    "l": 15,
-   "avg_opp": 28.894736842105264,
+   "avg_opp": 29.526315789473685,
    "brackets": {
     "top": [
      0,
-     3
+     1
     ],
     "mid": [
      0,
-     7
+     9
     ],
     "low": [
      4,
@@ -3453,7 +3730,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 18
+     "opp_rank": 20
     },
     {
      "opp": "Luis Munoz",
@@ -3503,7 +3780,7 @@
      "date": "14.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 35
     },
     {
      "opp": "Elia Meyer",
@@ -3513,7 +3790,7 @@
      "date": "14.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Silvan Bücheli",
@@ -3533,7 +3810,7 @@
      "date": "23.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 12
     },
     {
      "opp": "Daniel Forrer",
@@ -3553,7 +3830,7 @@
      "date": "23.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 29
+     "opp_rank": 30
     },
     {
      "opp": "Alex Grohmann",
@@ -3563,7 +3840,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Adam Montgomery",
@@ -3573,7 +3850,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 23
+     "opp_rank": 24
     },
     {
      "opp": "Daniel Strasser",
@@ -3583,7 +3860,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 15
+     "opp_rank": 17
     },
     {
      "opp": "Markus Müller",
@@ -3593,7 +3870,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 14
     },
     {
      "opp": "Jonathan Palumbo",
@@ -3623,7 +3900,7 @@
      "date": "11.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Jonas Herbinger",
@@ -3644,15 +3921,15 @@
    "n": 14,
    "w": 2,
    "l": 12,
-   "avg_opp": 34.285714285714285,
+   "avg_opp": 34.785714285714285,
    "brackets": {
     "top": [
      0,
-     2
+     1
     ],
     "mid": [
      1,
-     2
+     3
     ],
     "low": [
      1,
@@ -3668,7 +3945,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Tom Lanz",
@@ -3698,7 +3975,7 @@
      "date": "24.08.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 18
+     "opp_rank": 20
     },
     {
      "opp": "Jonas Herbinger",
@@ -3718,7 +3995,7 @@
      "date": "07.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 31
+     "opp_rank": 32
     },
     {
      "opp": "Patric Fricker",
@@ -3748,7 +4025,7 @@
      "date": "23.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 12
     },
     {
      "opp": "Silvan Bücheli",
@@ -3768,7 +4045,7 @@
      "date": "27.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 28
+     "opp_rank": 29
     },
     {
      "opp": "Lucky Aebischer",
@@ -3830,16 +4107,38 @@
   {
    "rank": 3,
    "team": "DARTFABRIK STEEL",
-   "played": 12,
+   "played": 13,
    "pp": 26,
-   "pm": 10,
-   "gp": 122,
-   "gm": 96,
-   "sp": 282,
-   "sm": 241
+   "pm": 13,
+   "gp": 130,
+   "gm": 106,
+   "sp": 303,
+   "sm": 262
   },
   {
    "rank": 4,
+   "team": "Irish Skulls ;) Steel",
+   "played": 14,
+   "pp": 22,
+   "pm": 20,
+   "gp": 120,
+   "gm": 133,
+   "sp": 298,
+   "sm": 320
+  },
+  {
+   "rank": 5,
+   "team": "Double Trouble Steeldarters",
+   "played": 14,
+   "pp": 21,
+   "pm": 21,
+   "gp": 133,
+   "gm": 121,
+   "sp": 309,
+   "sm": 307
+  },
+  {
+   "rank": 6,
    "team": "Dart Ost",
    "played": 13,
    "pp": 19,
@@ -3848,28 +4147,6 @@
    "gm": 123,
    "sp": 276,
    "sm": 285
-  },
-  {
-   "rank": 5,
-   "team": "Irish Skulls ;) Steel",
-   "played": 13,
-   "pp": 19,
-   "pm": 20,
-   "gp": 110,
-   "gm": 125,
-   "sp": 277,
-   "sm": 299
-  },
-  {
-   "rank": 6,
-   "team": "Double Trouble Steeldarters",
-   "played": 13,
-   "pp": 18,
-   "pm": 21,
-   "gp": 121,
-   "gm": 115,
-   "sp": 283,
-   "sm": 288
   },
   {
    "rank": 7,
@@ -3896,13 +4173,13 @@
   {
    "rank": 9,
    "team": "Braschtli's Darter 2",
-   "played": 12,
+   "played": 13,
    "pp": 4,
-   "pm": 32,
-   "gp": 72,
-   "gm": 145,
-   "sp": 195,
-   "sm": 324
+   "pm": 35,
+   "gp": 78,
+   "gm": 157,
+   "sp": 214,
+   "sm": 350
   }
  ],
  "schedule": [
@@ -4376,7 +4653,7 @@
    "home": "Irish Skulls ;) Steel",
    "guest": "DARTFABRIK STEEL",
    "place": "Arbon",
-   "played": false
+   "played": true
   },
   {
    "nr": "2621654",
@@ -4384,7 +4661,7 @@
    "home": "Double Trouble Steeldarters",
    "guest": "Braschtli's Darter 2",
    "place": "Rorschach",
-   "played": false
+   "played": true
   },
   {
    "nr": "2621655",
