@@ -1,0 +1,125 @@
+{
+ "date": "07.12.2026",
+ "home": "Braschtli's Darter 2",
+ "guest": "Irish Skulls ;) Steel",
+ "games": [
+  {
+   "round": 1,
+   "home": "Heiri Kuratli",
+   "guest": "Naser Toja",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Andreas Hutter",
+   "guest": "Marco Müller",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Christian Hutter",
+   "guest": "Chris Malang",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Richard Sieber",
+   "guest": "Martin Gerber",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Christian Hutter",
+   "guest": "Marco Müller",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Heiri Kuratli",
+   "guest": "Martin Gerber",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Andreas Hutter",
+   "guest": "Chris Malang",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Richard Sieber",
+   "guest": "Naser Toja",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Heiri Kuratli",
+   "guest": "Marco Müller",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Christian Hutter",
+   "guest": "Martin Gerber",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Andreas Hutter",
+   "guest": "Naser Toja",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Richard Sieber",
+   "guest": "Chris Malang",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Heiri Kuratli",
+   "guest": "Chris Malang",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Andreas Hutter",
+   "guest": "Martin Gerber",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Christian Hutter",
+   "guest": "Naser Toja",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Richard Sieber",
+   "guest": "Marco Müller",
+   "sets": "1:2",
+   "home_win": false
+  }
+ ],
+ "summary": [
+  "3:0",
+  "11:7",
+  "25:19"
+ ],
+ "extras": []
+}

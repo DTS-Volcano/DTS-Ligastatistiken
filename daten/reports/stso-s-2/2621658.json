@@ -1,0 +1,125 @@
+{
+ "date": "07.12.2026",
+ "home": "Dart Ost",
+ "guest": "2010er Steel",
+ "games": [
+  {
+   "round": 1,
+   "home": "Joel Ghirlanda",
+   "guest": "Marc Brassel",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Jan Müller",
+   "guest": "Lucky Aebischer",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Alessio Demarchi",
+   "guest": "Serge Schiess",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Phillipe Graf",
+   "guest": "Luis Munoz",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Alessio Demarchi",
+   "guest": "Lucky Aebischer",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Joel Ghirlanda",
+   "guest": "Luis Munoz",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Jan Müller",
+   "guest": "Serge Schiess",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Phillipe Graf",
+   "guest": "Marc Brassel",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Joel Ghirlanda",
+   "guest": "Lucky Aebischer",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Alessio Demarchi",
+   "guest": "Luis Munoz",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Jan Müller",
+   "guest": "Marc Brassel",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Phillipe Graf",
+   "guest": "Serge Schiess",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Joel Ghirlanda",
+   "guest": "Serge Schiess",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Jan Müller",
+   "guest": "Luis Munoz",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Alessio Demarchi",
+   "guest": "Marc Brassel",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Phillipe Graf",
+   "guest": "Lucky Aebischer",
+   "sets": "2:0",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "13:5",
+  "26:18"
+ ],
+ "extras": []
+}
