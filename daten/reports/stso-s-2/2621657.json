@@ -1,0 +1,125 @@
+{
+ "date": "09.12.2026",
+ "home": "Double Trouble Steeldarters",
+ "guest": "DARTFABRIK STEEL",
+ "games": [
+  {
+   "round": 1,
+   "home": "Nevio Bachmann",
+   "guest": "Lukas Hollenstein",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Daniel Laszlo Sandor",
+   "guest": "Markus Müller",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Elia Tanner",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Juliano Goncalves da Costa",
+   "guest": "Alex Grohmann",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Elia Tanner",
+   "guest": "Markus Müller",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Nevio Bachmann",
+   "guest": "Alex Grohmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Daniel Laszlo Sandor",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Juliano Goncalves da Costa",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Nevio Bachmann",
+   "guest": "Markus Müller",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Elia Tanner",
+   "guest": "Alex Grohmann",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Daniel Laszlo Sandor",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Juliano Goncalves da Costa",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Nevio Bachmann",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Daniel Laszlo Sandor",
+   "guest": "Alex Grohmann",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Elia Tanner",
+   "guest": "Lukas Hollenstein",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Juliano Goncalves da Costa",
+   "guest": "Markus Müller",
+   "sets": "2:1",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "10:8",
+  "22:20"
+ ],
+ "extras": []
+}
