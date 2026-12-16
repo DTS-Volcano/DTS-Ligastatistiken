@@ -7,7 +7,7 @@
    "points": "3:0",
    "games": "11:7",
    "sets": "24:21",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621597&gruppe=STSO S 2",
    "nr": "2621597",
    "rounds": {
     "1": [
@@ -124,7 +124,7 @@
    "points": "3:0",
    "games": "12:6",
    "sets": "26:17",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621602&gruppe=STSO S 2",
    "nr": "2621602",
    "rounds": {
     "1": [
@@ -241,7 +241,7 @@
    "points": "3:0",
    "games": "12:6",
    "sets": "27:15",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621604&gruppe=STSO S 2",
    "nr": "2621604",
    "rounds": {
     "1": [
@@ -358,7 +358,7 @@
    "points": "0:3",
    "games": "8:10",
    "sets": "19:26",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621608&gruppe=STSO S 2",
    "nr": "2621608",
    "rounds": {
     "1": [
@@ -475,7 +475,7 @@
    "points": "3:0",
    "games": "12:6",
    "sets": "25:19",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621614&gruppe=STSO S 2",
    "nr": "2621614",
    "rounds": {
     "1": [
@@ -592,7 +592,7 @@
    "points": "3:0",
    "games": "12:6",
    "sets": "26:18",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621617&gruppe=STSO S 2",
    "nr": "2621617",
    "rounds": {
     "1": [
@@ -709,7 +709,7 @@
    "points": "0:3",
    "games": "6:12",
    "sets": "17:26",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621620&gruppe=STSO S 2",
    "nr": "2621620",
    "rounds": {
     "1": [
@@ -826,7 +826,7 @@
    "points": "0:3",
    "games": "8:10",
    "sets": "19:26",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621629&gruppe=STSO S 2",
    "nr": "2621629",
    "rounds": {
     "1": [
@@ -943,7 +943,7 @@
    "points": "2:1",
    "games": "10:9",
    "sets": "25:25",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621634&gruppe=STSO S 2",
    "nr": "2621634",
    "rounds": {
     "1": [
@@ -1060,7 +1060,7 @@
    "points": "0:3",
    "games": "8:10",
    "sets": "17:24",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621637&gruppe=STSO S 2",
    "nr": "2621637",
    "rounds": {
     "1": [
@@ -1177,7 +1177,7 @@
    "points": "1:2",
    "games": "9:10",
    "sets": "22:23",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621642&gruppe=STSO S 2",
    "nr": "2621642",
    "rounds": {
     "1": [
@@ -1294,7 +1294,7 @@
    "points": "0:3",
    "games": "8:10",
    "sets": "21:21",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621646&gruppe=STSO S 2",
    "nr": "2621646",
    "rounds": {
     "1": [
@@ -1411,7 +1411,7 @@
    "points": "0:3",
    "games": "5:13",
    "sets": "15:27",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621650&gruppe=STSO S 2",
    "nr": "2621650",
    "rounds": {
     "1": [
@@ -1528,7 +1528,7 @@
    "points": "3:0",
    "games": "12:6",
    "sets": "26:19",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621654&gruppe=STSO S 2",
    "nr": "2621654",
    "rounds": {
     "1": [
@@ -1645,7 +1645,7 @@
    "points": "3:0",
    "games": "10:8",
    "sets": "22:20",
-   "url": "offline",
+   "url": "https://vfc.ch/sp_rapport.php?sp_nr=2621657&gruppe=STSO S 2",
    "nr": "2621657",
    "rounds": {
     "1": [
@@ -1763,15 +1763,15 @@
    "n": 40,
    "w": 31,
    "l": 9,
-   "avg_opp": 28.275,
+   "avg_opp": 28.175,
    "brackets": {
     "top": [
-     8,
-     3
+     7,
+     4
     ],
     "mid": [
-     3,
-     6
+     4,
+     5
     ],
     "low": [
      20,
@@ -1787,7 +1787,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 61
+     "opp_rank": 60
     },
     {
      "opp": "Serge Schiess",
@@ -1797,7 +1797,7 @@
      "date": "24.08.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Marc Brassel",
@@ -1807,7 +1807,7 @@
      "date": "24.08.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 18
     },
     {
      "opp": "Luis Munoz",
@@ -1817,7 +1817,7 @@
      "date": "24.08.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Fabian Aerne",
@@ -1827,7 +1827,7 @@
      "date": "07.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 52
+     "opp_rank": 66
     },
     {
      "opp": "Patric Fricker",
@@ -1847,7 +1847,7 @@
      "date": "07.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 28
     },
     {
      "opp": "Jonas Herbinger",
@@ -1857,7 +1857,7 @@
      "date": "07.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Felix Schwager",
@@ -1887,7 +1887,7 @@
      "date": "14.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 36
+     "opp_rank": 37
     },
     {
      "opp": "Martin Vomend",
@@ -1897,7 +1897,7 @@
      "date": "14.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Alessio Demarchi",
@@ -1907,7 +1907,7 @@
      "date": "23.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 26
+     "opp_rank": 27
     },
     {
      "opp": "Joel Ghirlanda",
@@ -1917,7 +1917,7 @@
      "date": "23.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Phillipe Graf",
@@ -1927,7 +1927,7 @@
      "date": "23.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Silvan Bücheli",
@@ -1947,7 +1947,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Christian Hutter",
@@ -1957,7 +1957,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Andreas Hutter",
@@ -1967,7 +1967,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Heiri Kuratli",
@@ -1977,7 +1977,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Stefan Pfeifer",
@@ -1987,7 +1987,7 @@
      "date": "21.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 35
+     "opp_rank": 36
     },
     {
      "opp": "Michael Loser",
@@ -2007,7 +2007,7 @@
      "date": "21.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 2
+     "opp_rank": 3
     },
     {
      "opp": "Martin Seidelmann",
@@ -2017,7 +2017,7 @@
      "date": "21.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 3
+     "opp_rank": 2
     },
     {
      "opp": "Luis Munoz",
@@ -2027,7 +2027,7 @@
      "date": "27.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Jonathan Palumbo",
@@ -2037,7 +2037,7 @@
      "date": "27.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 42
+     "opp_rank": 43
     },
     {
      "opp": "Martin Gerber",
@@ -2047,7 +2047,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Chris Malang",
@@ -2057,7 +2057,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Marco Müller",
@@ -2067,7 +2067,7 @@
      "date": "04.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Matthias Sutter",
@@ -2077,7 +2077,7 @@
      "date": "04.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Angelo Michielin",
@@ -2107,7 +2107,7 @@
      "date": "18.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 20
     },
     {
      "opp": "Martin Vomend",
@@ -2117,7 +2117,7 @@
      "date": "18.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Elia Meyer",
@@ -2147,7 +2147,7 @@
      "date": "02.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Richard Sieber",
@@ -2157,7 +2157,7 @@
      "date": "02.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Andreas Hutter",
@@ -2167,7 +2167,7 @@
      "date": "02.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Heiri Kuratli",
@@ -2177,29 +2177,29 @@
      "date": "02.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 41
+     "opp_rank": 39
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Juliano Goncalves da Costa",
-   "rank": 16,
+   "rank": 17,
    "n": 37,
    "w": 24,
    "l": 13,
-   "avg_opp": 27.43243243243243,
+   "avg_opp": 27.81081081081081,
    "brackets": {
     "top": [
-     4,
-     4
+     3,
+     3
     ],
     "mid": [
      7,
-     7
+     8
     ],
     "low": [
-     13,
+     14,
      2
     ]
    },
@@ -2212,7 +2212,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Marc Brassel",
@@ -2222,7 +2222,7 @@
      "date": "24.08.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 18
     },
     {
      "opp": "Marcel Staubli",
@@ -2252,7 +2252,7 @@
      "date": "02.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Oliver Hutter",
@@ -2262,7 +2262,7 @@
      "date": "07.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 28
     },
     {
      "opp": "Jonas Herbinger",
@@ -2272,7 +2272,7 @@
      "date": "07.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Cedric Hutter",
@@ -2282,7 +2282,7 @@
      "date": "07.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 55
+     "opp_rank": 54
     },
     {
      "opp": "Patric Fricker",
@@ -2302,7 +2302,7 @@
      "date": "14.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 36
+     "opp_rank": 37
     },
     {
      "opp": "Martin Vomend",
@@ -2312,7 +2312,7 @@
      "date": "14.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Felix Schwager",
@@ -2342,7 +2342,7 @@
      "date": "23.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Alessio Demarchi",
@@ -2352,7 +2352,7 @@
      "date": "23.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 26
+     "opp_rank": 27
     },
     {
      "opp": "Silvan Bücheli",
@@ -2372,7 +2372,7 @@
      "date": "23.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Adam Montgomery",
@@ -2382,7 +2382,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 25
+     "opp_rank": 26
     },
     {
      "opp": "Alex Grohmann",
@@ -2392,7 +2392,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Markus Müller",
@@ -2402,7 +2402,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Daniel Strasser",
@@ -2412,7 +2412,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Matthias Sutter",
@@ -2422,7 +2422,7 @@
      "date": "04.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Marco Müller",
@@ -2432,7 +2432,7 @@
      "date": "04.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Patric Fricker",
@@ -2462,7 +2462,7 @@
      "date": "25.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Phillipe Graf",
@@ -2472,7 +2472,7 @@
      "date": "25.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Jan Müller",
@@ -2482,7 +2482,7 @@
      "date": "25.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 34
+     "opp_rank": 35
     },
     {
      "opp": "Silvan Bücheli",
@@ -2502,7 +2502,7 @@
      "date": "02.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Christian Hutter",
@@ -2512,7 +2512,7 @@
      "date": "02.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Heiri Kuratli",
@@ -2522,7 +2522,7 @@
      "date": "02.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Andreas Hutter",
@@ -2532,7 +2532,7 @@
      "date": "02.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Alex Grohmann",
@@ -2542,7 +2542,7 @@
      "date": "09.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -2552,7 +2552,7 @@
      "date": "09.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 44
+     "opp_rank": 45
     },
     {
      "opp": "Lukas Hollenstein",
@@ -2562,7 +2562,7 @@
      "date": "09.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 23
+     "opp_rank": 25
     },
     {
      "opp": "Markus Müller",
@@ -2572,29 +2572,29 @@
      "date": "09.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 15
+     "opp_rank": 16
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Nevio Bachmann",
-   "rank": 13,
+   "rank": 14,
    "n": 37,
    "w": 24,
    "l": 13,
-   "avg_opp": 30.243243243243242,
+   "avg_opp": 30.945945945945947,
    "brackets": {
     "top": [
      2,
      6
     ],
     "mid": [
-     4,
+     5,
      5
     ],
     "low": [
-     18,
+     17,
      2
     ]
    },
@@ -2607,7 +2607,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Chris Malang",
@@ -2617,7 +2617,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Naser Toja",
@@ -2627,7 +2627,7 @@
      "date": "02.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 49
+     "opp_rank": 50
     },
     {
      "opp": "Demian Senn",
@@ -2637,7 +2637,7 @@
      "date": "02.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 56
+     "opp_rank": 55
     },
     {
      "opp": "Patric Fricker",
@@ -2657,7 +2657,7 @@
      "date": "07.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 52
+     "opp_rank": 66
     },
     {
      "opp": "Jonas Herbinger",
@@ -2667,7 +2667,7 @@
      "date": "07.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Oliver Hutter",
@@ -2677,7 +2677,7 @@
      "date": "07.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 28
     },
     {
      "opp": "Felix Schwager",
@@ -2697,7 +2697,7 @@
      "date": "23.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 26
+     "opp_rank": 27
     },
     {
      "opp": "Daniel Forrer",
@@ -2707,7 +2707,7 @@
      "date": "23.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 60
+     "opp_rank": 59
     },
     {
      "opp": "Andreas Hutter",
@@ -2717,7 +2717,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Heiri Kuratli",
@@ -2727,7 +2727,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Richard Sieber",
@@ -2737,7 +2737,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Christian Hutter",
@@ -2747,7 +2747,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -2757,7 +2757,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 44
+     "opp_rank": 45
     },
     {
      "opp": "Markus Müller",
@@ -2767,7 +2767,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Alex Grohmann",
@@ -2777,7 +2777,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Lars Gamper",
@@ -2787,7 +2787,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 66
+     "opp_rank": 65
     },
     {
      "opp": "Valentin Matt",
@@ -2797,7 +2797,7 @@
      "date": "21.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 2
+     "opp_rank": 3
     },
     {
      "opp": "Martin Seidelmann",
@@ -2807,7 +2807,7 @@
      "date": "21.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 3
+     "opp_rank": 2
     },
     {
      "opp": "Stefan Pfeifer",
@@ -2817,7 +2817,7 @@
      "date": "21.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 35
+     "opp_rank": 36
     },
     {
      "opp": "Michael Loser",
@@ -2847,7 +2847,7 @@
      "date": "27.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Marco Müller",
@@ -2857,7 +2857,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Matthias Sutter",
@@ -2867,7 +2867,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Martin Gerber",
@@ -2877,7 +2877,7 @@
      "date": "04.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Chris Malang",
@@ -2887,7 +2887,7 @@
      "date": "04.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Angelo Michielin",
@@ -2917,7 +2917,7 @@
      "date": "11.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Fabian Ziegler",
@@ -2937,7 +2937,7 @@
      "date": "09.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 23
+     "opp_rank": 25
     },
     {
      "opp": "Markus Müller",
@@ -2947,7 +2947,7 @@
      "date": "09.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Alex Grohmann",
@@ -2957,7 +2957,7 @@
      "date": "09.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -2967,18 +2967,18 @@
      "date": "09.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 44
+     "opp_rank": 45
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Daniel Laszlo Sandor",
-   "rank": 30,
+   "rank": 32,
    "n": 30,
    "w": 17,
    "l": 13,
-   "avg_opp": 23.7,
+   "avg_opp": 23.733333333333334,
    "brackets": {
     "top": [
      4,
@@ -2986,11 +2986,11 @@
     ],
     "mid": [
      4,
-     5
+     4
     ],
     "low": [
      9,
-     2
+     3
     ]
    },
    "rows": [
@@ -3002,7 +3002,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Martin Gerber",
@@ -3012,7 +3012,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Marco Müller",
@@ -3022,7 +3022,7 @@
      "date": "02.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Naser Toja",
@@ -3032,7 +3032,7 @@
      "date": "02.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 49
+     "opp_rank": 50
     },
     {
      "opp": "Christian Hutter",
@@ -3042,7 +3042,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Richard Sieber",
@@ -3052,7 +3052,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Heiri Kuratli",
@@ -3062,7 +3062,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Andreas Hutter",
@@ -3072,7 +3072,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Martin Seidelmann",
@@ -3082,7 +3082,7 @@
      "date": "21.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 3
+     "opp_rank": 2
     },
     {
      "opp": "Valentin Matt",
@@ -3092,7 +3092,7 @@
      "date": "21.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 2
+     "opp_rank": 3
     },
     {
      "opp": "Michael Loser",
@@ -3112,7 +3112,7 @@
      "date": "21.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 35
+     "opp_rank": 36
     },
     {
      "opp": "Jonas Herbinger",
@@ -3122,7 +3122,7 @@
      "date": "11.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Fabian Ziegler",
@@ -3162,7 +3162,7 @@
      "date": "18.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Roberto Lisitsov",
@@ -3172,7 +3172,7 @@
      "date": "18.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 20
     },
     {
      "opp": "Jan Müller",
@@ -3182,7 +3182,7 @@
      "date": "25.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 34
+     "opp_rank": 35
     },
     {
      "opp": "Silvan Bücheli",
@@ -3202,7 +3202,7 @@
      "date": "25.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Phillipe Graf",
@@ -3212,7 +3212,7 @@
      "date": "25.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Andreas Hutter",
@@ -3222,7 +3222,7 @@
      "date": "02.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Heiri Kuratli",
@@ -3232,7 +3232,7 @@
      "date": "02.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Christian Hutter",
@@ -3242,7 +3242,7 @@
      "date": "02.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Richard Sieber",
@@ -3252,7 +3252,7 @@
      "date": "02.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Markus Müller",
@@ -3262,7 +3262,7 @@
      "date": "09.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Lukas Hollenstein",
@@ -3272,7 +3272,7 @@
      "date": "09.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 23
+     "opp_rank": 25
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -3282,7 +3282,7 @@
      "date": "09.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 44
+     "opp_rank": 45
     },
     {
      "opp": "Alex Grohmann",
@@ -3292,30 +3292,30 @@
      "date": "09.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 20
+     "opp_rank": 23
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Kevin Notter",
-   "rank": 43,
+   "rank": 44,
    "n": 38,
    "w": 13,
    "l": 25,
-   "avg_opp": 24.263157894736842,
+   "avg_opp": 24.57894736842105,
    "brackets": {
     "top": [
      0,
-     12
+     10
     ],
     "mid": [
      4,
-     7
+     8
     ],
     "low": [
      9,
-     6
+     7
     ]
    },
    "rows": [
@@ -3327,7 +3327,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Marco Müller",
@@ -3337,7 +3337,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Martin Gerber",
@@ -3347,7 +3347,7 @@
      "date": "02.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Chris Malang",
@@ -3357,7 +3357,7 @@
      "date": "02.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Elia Meyer",
@@ -3387,7 +3387,7 @@
      "date": "14.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Mic Andres",
@@ -3397,7 +3397,7 @@
      "date": "14.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 36
+     "opp_rank": 37
     },
     {
      "opp": "Markus Müller",
@@ -3407,7 +3407,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -3417,7 +3417,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 44
+     "opp_rank": 45
     },
     {
      "opp": "Adam Montgomery",
@@ -3427,7 +3427,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 25
+     "opp_rank": 26
     },
     {
      "opp": "Alex Grohmann",
@@ -3437,7 +3437,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Michael Loser",
@@ -3457,7 +3457,7 @@
      "date": "21.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 35
+     "opp_rank": 36
     },
     {
      "opp": "Martin Seidelmann",
@@ -3467,7 +3467,7 @@
      "date": "21.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 3
+     "opp_rank": 2
     },
     {
      "opp": "Valentin Matt",
@@ -3477,7 +3477,7 @@
      "date": "21.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 2
+     "opp_rank": 3
     },
     {
      "opp": "Serge Schiess",
@@ -3487,7 +3487,7 @@
      "date": "27.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Lucky Aebischer",
@@ -3507,7 +3507,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Marco Müller",
@@ -3517,7 +3517,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Chris Malang",
@@ -3527,7 +3527,7 @@
      "date": "04.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Martin Gerber",
@@ -3537,7 +3537,7 @@
      "date": "04.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Patric Fricker",
@@ -3577,7 +3577,7 @@
      "date": "11.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Martin Vomend",
@@ -3587,7 +3587,7 @@
      "date": "18.11.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Roberto Lisitsov",
@@ -3597,7 +3597,7 @@
      "date": "18.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 20
     },
     {
      "opp": "Felix Schwager",
@@ -3627,7 +3627,7 @@
      "date": "25.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Joel Ghirlanda",
@@ -3637,7 +3637,7 @@
      "date": "25.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Silvan Bücheli",
@@ -3657,7 +3657,7 @@
      "date": "25.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 34
+     "opp_rank": 35
     },
     {
      "opp": "Heiri Kuratli",
@@ -3667,7 +3667,7 @@
      "date": "02.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Andreas Hutter",
@@ -3677,7 +3677,7 @@
      "date": "02.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Richard Sieber",
@@ -3687,7 +3687,7 @@
      "date": "02.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Christian Hutter",
@@ -3697,30 +3697,30 @@
      "date": "02.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 6
+     "opp_rank": 5
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Elia Tanner",
-   "rank": 48,
+   "rank": 49,
    "n": 25,
    "w": 8,
    "l": 17,
-   "avg_opp": 26.44,
+   "avg_opp": 26.68,
    "brackets": {
     "top": [
-     1,
+     0,
      5
     ],
     "mid": [
-     2,
-     6
+     3,
+     5
     ],
     "low": [
      5,
-     6
+     7
     ]
    },
    "rows": [
@@ -3732,7 +3732,7 @@
      "date": "02.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 9
+     "opp_rank": 11
     },
     {
      "opp": "Matthias Sutter",
@@ -3742,7 +3742,7 @@
      "date": "02.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 22
+     "opp_rank": 24
     },
     {
      "opp": "Chris Malang",
@@ -3752,7 +3752,7 @@
      "date": "02.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Heiri Kuratli",
@@ -3762,7 +3762,7 @@
      "date": "28.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 41
+     "opp_rank": 39
     },
     {
      "opp": "Andreas Hutter",
@@ -3772,7 +3772,7 @@
      "date": "28.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 62
+     "opp_rank": 61
     },
     {
      "opp": "Christian Hutter",
@@ -3782,7 +3782,7 @@
      "date": "28.09.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 6
+     "opp_rank": 5
     },
     {
      "opp": "Richard Sieber",
@@ -3792,7 +3792,7 @@
      "date": "28.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 11
+     "opp_rank": 9
     },
     {
      "opp": "Lucky Aebischer",
@@ -3812,7 +3812,7 @@
      "date": "27.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Luis Munoz",
@@ -3822,7 +3822,7 @@
      "date": "27.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Jonathan Palumbo",
@@ -3832,7 +3832,7 @@
      "date": "27.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 42
+     "opp_rank": 43
     },
     {
      "opp": "Chris Malang",
@@ -3842,7 +3842,7 @@
      "date": "04.11.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 40
+     "opp_rank": 41
     },
     {
      "opp": "Martin Gerber",
@@ -3852,7 +3852,7 @@
      "date": "04.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 5
+     "opp_rank": 6
     },
     {
      "opp": "Elia Meyer",
@@ -3882,7 +3882,7 @@
      "date": "18.11.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 24
+     "opp_rank": 20
     },
     {
      "opp": "Martin Vomend",
@@ -3892,7 +3892,7 @@
      "date": "18.11.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Silvan Bücheli",
@@ -3912,7 +3912,7 @@
      "date": "25.11.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 34
+     "opp_rank": 35
     },
     {
      "opp": "Phillipe Graf",
@@ -3922,7 +3922,7 @@
      "date": "25.11.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Joel Ghirlanda",
@@ -3932,7 +3932,7 @@
      "date": "25.11.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 29
+     "opp_rank": 31
     },
     {
      "opp": "Jean-Dominique Bollhalder",
@@ -3942,7 +3942,7 @@
      "date": "09.12.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 44
+     "opp_rank": 45
     },
     {
      "opp": "Alex Grohmann",
@@ -3952,7 +3952,7 @@
      "date": "09.12.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Markus Müller",
@@ -3962,7 +3962,7 @@
      "date": "09.12.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Lukas Hollenstein",
@@ -3972,26 +3972,26 @@
      "date": "09.12.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 23
+     "opp_rank": 25
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Pascal Maulaz",
-   "rank": 53,
+   "rank": 52,
    "n": 19,
    "w": 4,
    "l": 15,
-   "avg_opp": 29.31578947368421,
+   "avg_opp": 29.473684210526315,
    "brackets": {
     "top": [
      0,
-     2
+     1
     ],
     "mid": [
      0,
-     8
+     9
     ],
     "low": [
      4,
@@ -4007,7 +4007,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 18
     },
     {
      "opp": "Luis Munoz",
@@ -4017,7 +4017,7 @@
      "date": "24.08.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Lucky Aebischer",
@@ -4047,7 +4047,7 @@
      "date": "14.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 45
+     "opp_rank": 42
     },
     {
      "opp": "Mic Andres",
@@ -4057,7 +4057,7 @@
      "date": "14.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 36
+     "opp_rank": 37
     },
     {
      "opp": "Elia Meyer",
@@ -4087,7 +4087,7 @@
      "date": "23.09.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Daniel Forrer",
@@ -4097,7 +4097,7 @@
      "date": "23.09.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 60
+     "opp_rank": 59
     },
     {
      "opp": "Alessio Demarchi",
@@ -4107,7 +4107,7 @@
      "date": "23.09.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 26
+     "opp_rank": 27
     },
     {
      "opp": "Alex Grohmann",
@@ -4117,7 +4117,7 @@
      "date": "05.10.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 20
+     "opp_rank": 23
     },
     {
      "opp": "Adam Montgomery",
@@ -4127,7 +4127,7 @@
      "date": "05.10.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 25
+     "opp_rank": 26
     },
     {
      "opp": "Daniel Strasser",
@@ -4137,7 +4137,7 @@
      "date": "05.10.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 17
+     "opp_rank": 19
     },
     {
      "opp": "Markus Müller",
@@ -4147,7 +4147,7 @@
      "date": "05.10.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 15
+     "opp_rank": 16
     },
     {
      "opp": "Jonathan Palumbo",
@@ -4157,7 +4157,7 @@
      "date": "27.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 42
+     "opp_rank": 43
     },
     {
      "opp": "Luis Munoz",
@@ -4167,7 +4167,7 @@
      "date": "27.10.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Fabian Ziegler",
@@ -4187,30 +4187,30 @@
      "date": "11.11.2026",
      "round": 2,
      "home": true,
-     "opp_rank": 39
+     "opp_rank": 40
     }
    ],
    "team": "Double Trouble Steeldarters"
   },
   {
    "name": "Tobias Fiedler",
-   "rank": 57,
+   "rank": 56,
    "n": 14,
    "w": 2,
    "l": 12,
-   "avg_opp": 34.857142857142854,
+   "avg_opp": 34.357142857142854,
    "brackets": {
     "top": [
      0,
-     2
+     1
     ],
     "mid": [
      1,
-     0
+     2
     ],
     "low": [
      1,
-     10
+     9
     ]
    },
    "rows": [
@@ -4222,7 +4222,7 @@
      "date": "24.08.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Tom Lanz",
@@ -4232,7 +4232,7 @@
      "date": "24.08.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 61
+     "opp_rank": 60
     },
     {
      "opp": "Luis Munoz",
@@ -4242,7 +4242,7 @@
      "date": "24.08.2026",
      "round": 3,
      "home": false,
-     "opp_rank": 37
+     "opp_rank": 34
     },
     {
      "opp": "Marc Brassel",
@@ -4252,7 +4252,7 @@
      "date": "24.08.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 19
+     "opp_rank": 18
     },
     {
      "opp": "Jonas Herbinger",
@@ -4262,7 +4262,7 @@
      "date": "07.09.2026",
      "round": 1,
      "home": false,
-     "opp_rank": 39
+     "opp_rank": 40
     },
     {
      "opp": "Oliver Hutter",
@@ -4272,7 +4272,7 @@
      "date": "07.09.2026",
      "round": 2,
      "home": false,
-     "opp_rank": 33
+     "opp_rank": 28
     },
     {
      "opp": "Patric Fricker",
@@ -4292,7 +4292,7 @@
      "date": "07.09.2026",
      "round": 4,
      "home": false,
-     "opp_rank": 55
+     "opp_rank": 54
     },
     {
      "opp": "Phillipe Graf",
@@ -4302,7 +4302,7 @@
      "date": "23.09.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 10
+     "opp_rank": 13
     },
     {
      "opp": "Silvan Bücheli",
@@ -4322,7 +4322,7 @@
      "date": "27.10.2026",
      "round": 1,
      "home": true,
-     "opp_rank": 32
+     "opp_rank": 33
     },
     {
      "opp": "Lucky Aebischer",
@@ -4342,7 +4342,7 @@
      "date": "27.10.2026",
      "round": 3,
      "home": true,
-     "opp_rank": 42
+     "opp_rank": 43
     },
     {
      "opp": "Luis Munoz",
@@ -4352,7 +4352,7 @@
      "date": "27.10.2026",
      "round": 4,
      "home": true,
-     "opp_rank": 37
+     "opp_rank": 34
     }
    ],
    "team": "Double Trouble Steeldarters"
@@ -4362,24 +4362,24 @@
   {
    "rank": 1,
    "team": "Die Humorlosen",
-   "played": 13,
-   "pp": 39,
+   "played": 15,
+   "pp": 45,
    "pm": 0,
-   "gp": 194,
-   "gm": 40,
-   "sp": 407,
-   "sm": 132
+   "gp": 218,
+   "gm": 52,
+   "sp": 461,
+   "sm": 164
   },
   {
    "rank": 2,
    "team": "Irish Skulls Steel",
-   "played": 13,
-   "pp": 30,
-   "pm": 9,
-   "gp": 131,
-   "gm": 103,
-   "sp": 309,
-   "sm": 255
+   "played": 16,
+   "pp": 33,
+   "pm": 15,
+   "gp": 155,
+   "gm": 133,
+   "sp": 367,
+   "sm": 325
   },
   {
    "rank": 3,
@@ -4428,35 +4428,35 @@
   {
    "rank": 7,
    "team": "Dynamo Tresen",
-   "played": 14,
+   "played": 15,
    "pp": 10,
-   "pm": 32,
-   "gp": 102,
-   "gm": 152,
-   "sp": 252,
-   "sm": 351
+   "pm": 35,
+   "gp": 110,
+   "gm": 162,
+   "sp": 270,
+   "sm": 372
   },
   {
    "rank": 8,
-   "team": "2010er Steel",
-   "played": 14,
-   "pp": 9,
-   "pm": 33,
-   "gp": 90,
-   "gm": 164,
-   "sp": 256,
-   "sm": 370
+   "team": "Braschtli's Darter 2",
+   "played": 15,
+   "pp": 10,
+   "pm": 35,
+   "gp": 99,
+   "gm": 172,
+   "sp": 260,
+   "sm": 387
   },
   {
    "rank": 9,
-   "team": "Braschtli's Darter 2",
-   "played": 14,
-   "pp": 7,
-   "pm": 35,
-   "gp": 89,
-   "gm": 164,
-   "sp": 239,
-   "sm": 369
+   "team": "2010er Steel",
+   "played": 15,
+   "pp": 9,
+   "pm": 36,
+   "gp": 96,
+   "gm": 176,
+   "sp": 272,
+   "sm": 396
   }
  ],
  "schedule": [
@@ -4954,7 +4954,7 @@
    "home": "Irish Skulls Steel",
    "guest": "Die Humorlosen",
    "place": "Arbon",
-   "played": false
+   "played": true
   },
   {
    "nr": "2621658",
@@ -4978,7 +4978,7 @@
    "home": "2010er Steel",
    "guest": "Irish Skulls Steel",
    "place": "Gossau SG",
-   "played": false
+   "played": true
   },
   {
    "nr": "2621660",
@@ -4986,7 +4986,7 @@
    "home": "Braschtli's Darter 2",
    "guest": "Dynamo Tresen",
    "place": "Widnau",
-   "played": false
+   "played": true
   },
   {
    "nr": "2621661",

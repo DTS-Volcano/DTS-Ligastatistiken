@@ -1,0 +1,125 @@
+{
+ "date": "07.12.2026",
+ "home": "Irish Skulls Steel",
+ "guest": "Die Humorlosen",
+ "games": [
+  {
+   "round": 1,
+   "home": "Felix Schwager",
+   "guest": "Valentin Matt",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Roberto Lisitsov",
+   "guest": "Michael Loser",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Joel Breitenmoser",
+   "guest": "Luigino Gasperina",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Elia Meyer",
+   "guest": "Martin Seidelmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Joel Breitenmoser",
+   "guest": "Michael Loser",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Felix Schwager",
+   "guest": "Martin Seidelmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Roberto Lisitsov",
+   "guest": "Luigino Gasperina",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Elia Meyer",
+   "guest": "Valentin Matt",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Felix Schwager",
+   "guest": "Michael Loser",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Joel Breitenmoser",
+   "guest": "Martin Seidelmann",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Roberto Lisitsov",
+   "guest": "Valentin Matt",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Elia Meyer",
+   "guest": "Luigino Gasperina",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Felix Schwager",
+   "guest": "Luigino Gasperina",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Roberto Lisitsov",
+   "guest": "Martin Seidelmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Joel Breitenmoser",
+   "guest": "Valentin Matt",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Elia Meyer",
+   "guest": "Michael Loser",
+   "sets": "1:2",
+   "home_win": false
+  }
+ ],
+ "summary": [
+  "0:3",
+  "6:12",
+  "16:27"
+ ],
+ "extras": []
+}
