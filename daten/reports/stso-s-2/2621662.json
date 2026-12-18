@@ -1,0 +1,125 @@
+{
+ "date": "16.12.2026",
+ "home": "Irish Skulls ;) Steel",
+ "guest": "Dart Ost",
+ "games": [
+  {
+   "round": 1,
+   "home": "Matthias Sutter",
+   "guest": "Jan Müller",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Martin Gerber",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Marco Müller",
+   "guest": "Silvan Bücheli",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Demian Senn",
+   "guest": "Phillipe Graf",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Marco Müller",
+   "guest": "Joel Ghirlanda",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Matthias Sutter",
+   "guest": "Phillipe Graf",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Martin Gerber",
+   "guest": "Silvan Bücheli",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Demian Senn",
+   "guest": "Jan Müller",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Matthias Sutter",
+   "guest": "Joel Ghirlanda",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Marco Müller",
+   "guest": "Phillipe Graf",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Martin Gerber",
+   "guest": "Jan Müller",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Demian Senn",
+   "guest": "Silvan Bücheli",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Matthias Sutter",
+   "guest": "Silvan Bücheli",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Martin Gerber",
+   "guest": "Phillipe Graf",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Marco Müller",
+   "guest": "Jan Müller",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Demian Senn",
+   "guest": "Joel Ghirlanda",
+   "sets": "0:2",
+   "home_win": false
+  }
+ ],
+ "summary": [
+  "3:0",
+  "10:8",
+  "25:18"
+ ],
+ "extras": []
+}
