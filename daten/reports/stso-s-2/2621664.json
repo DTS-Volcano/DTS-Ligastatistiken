@@ -1,0 +1,125 @@
+{
+ "date": "21.12.2026",
+ "home": "Die Humorlosen",
+ "guest": "Double Trouble Steeldarters",
+ "games": [
+  {
+   "round": 1,
+   "home": "Valentin Matt",
+   "guest": "Christoph Wildermuth",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Michael Loser",
+   "guest": "Daniel Laszlo Sandor",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Martin Seidelmann",
+   "guest": "Juliano Goncalves da Costa",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Luigino Gasperina",
+   "guest": "Nevio Bachmann",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Martin Seidelmann",
+   "guest": "Daniel Laszlo Sandor",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Valentin Matt",
+   "guest": "Nevio Bachmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Michael Loser",
+   "guest": "Juliano Goncalves da Costa",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Luigino Gasperina",
+   "guest": "Christoph Wildermuth",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Valentin Matt",
+   "guest": "Daniel Laszlo Sandor",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Martin Seidelmann",
+   "guest": "Nevio Bachmann",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Michael Loser",
+   "guest": "Christoph Wildermuth",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Luigino Gasperina",
+   "guest": "Juliano Goncalves da Costa",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Valentin Matt",
+   "guest": "Juliano Goncalves da Costa",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Michael Loser",
+   "guest": "Nevio Bachmann",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Martin Seidelmann",
+   "guest": "Christoph Wildermuth",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Luigino Gasperina",
+   "guest": "Daniel Laszlo Sandor",
+   "sets": "2:1",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "10:8",
+  "24:21"
+ ],
+ "extras": []
+}

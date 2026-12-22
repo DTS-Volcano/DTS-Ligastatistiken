@@ -1,0 +1,125 @@
+{
+ "date": "21.12.2026",
+ "home": "2010er Steel",
+ "guest": "DARTFABRIK STEEL",
+ "games": [
+  {
+   "round": 1,
+   "home": "Serge Schiess",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Lucky Aebischer",
+   "guest": "Markus Müller",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Marcel Staubli",
+   "guest": "Lars Gamper",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Marc Brassel",
+   "guest": "Alex Grohmann",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Marcel Staubli",
+   "guest": "Markus Müller",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Serge Schiess",
+   "guest": "Alex Grohmann",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Lucky Aebischer",
+   "guest": "Lars Gamper",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Marc Brassel",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Serge Schiess",
+   "guest": "Markus Müller",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Marcel Staubli",
+   "guest": "Alex Grohmann",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Lucky Aebischer",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Marc Brassel",
+   "guest": "Lars Gamper",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Serge Schiess",
+   "guest": "Lars Gamper",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Lucky Aebischer",
+   "guest": "Alex Grohmann",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Marcel Staubli",
+   "guest": "Jean-Dominique Bollhalder",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Marc Brassel",
+   "guest": "Markus Müller",
+   "sets": "1:2",
+   "home_win": false
+  }
+ ],
+ "summary": [
+  "1:2",
+  "9:10",
+  "24:25"
+ ],
+ "extras": []
+}
