@@ -1,0 +1,125 @@
+{
+ "date": "21.12.2026",
+ "home": "Dynamo Tresen",
+ "guest": "Dart Ost",
+ "games": [
+  {
+   "round": 1,
+   "home": "Fabian Ziegler",
+   "guest": "Silvan Bücheli",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 1,
+   "home": "Oliver Hutter",
+   "guest": "Joel Ghirlanda",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Fabian Aerne",
+   "guest": "Phillipe Graf",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 1,
+   "home": "Jonas Herbinger",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Fabian Aerne",
+   "guest": "Joel Ghirlanda",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Fabian Ziegler",
+   "guest": "Katja Koch",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 3,
+   "home": "Patric Fricker",
+   "guest": "Phillipe Graf",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 3,
+   "home": "Jonas Herbinger",
+   "guest": "Silvan Bücheli",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Fabian Ziegler",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Fabian Aerne",
+   "guest": "Katja Koch",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 2,
+   "home": "Oliver Hutter",
+   "guest": "Silvan Bücheli",
+   "sets": "1:2",
+   "home_win": false
+  },
+  {
+   "round": 2,
+   "home": "Jonas Herbinger",
+   "guest": "Phillipe Graf",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Fabian Ziegler",
+   "guest": "Phillipe Graf",
+   "sets": "2:0",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Patric Fricker",
+   "guest": "Katja Koch",
+   "sets": "2:1",
+   "home_win": true
+  },
+  {
+   "round": 4,
+   "home": "Cedric Hutter",
+   "guest": "Silvan Bücheli",
+   "sets": "0:2",
+   "home_win": false
+  },
+  {
+   "round": 4,
+   "home": "Jonas Herbinger",
+   "guest": "Joel Ghirlanda",
+   "sets": "2:0",
+   "home_win": true
+  }
+ ],
+ "summary": [
+  "3:0",
+  "10:8",
+  "23:20"
+ ],
+ "extras": []
+}
